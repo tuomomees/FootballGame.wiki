@@ -1,12 +1,14 @@
-
+**Alkunäkymä**
 ![Alkunäkymä](https://github.com/tuomomees/FootballGame/blob/master/alkuvalikko.png)
 
+**Hahmovalikko**
 ![Hahmovalikko](https://github.com/tuomomees/FootballGame/blob/master/hahmovalikko.png)
 
-Kauppa
-<Tulossa>
-
+**Pelinäkymä**
 ![Pelinäkymä](https://github.com/tuomomees/FootballGame/blob/master/peli.png)
 
-Hahmot
+**Hahmot**
+<Tulossa>
+
+**Kauppa**
 <Tulossa>
