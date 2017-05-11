@@ -1,0 +1,3 @@
+Multiballs on kaksinpelattava kaksiulotteinen jalkapallopeli, jossa pelaajat pelaavat toisiaan vastaan. Pelin tarkoituksena on saada jalkapallo vastapelaajan maaliin ja estää vastapelaajan maaliyritykset. Peli loppuu kun kumpi tahansa pelaajista saa 10 maalia täyteen.
+
+Pelaaja voi valita itse pelattavan hahmon, pelitaustan ja pallon ulkoasun. Itse pelissä pelaajat ohjaavat hahmoja ympyränmuotoisilla virtuaalijoystickeillä, joita käytetään kosketuksella. 
